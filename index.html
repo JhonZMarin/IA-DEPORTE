@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>AI Sports Analytics</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <h2>⚽ AI Sports</h2>
+        <ul>
+            <li onclick="navigate('dashboard')">Dashboard</li>
+            <li onclick="navigate('analysis')">Análisis</li>
+            <li onclick="navigate('players')">Jugadores</li>
+        </ul>
+    </aside>
+
+    <main id="view"></main>
+
+</div>
+
+<script src="data.js"></script>
+<script src="components.js"></script>
+<script src="ui.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
